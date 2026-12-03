@@ -1,0 +1,6 @@
+{
+  "name": "SWATI PROPERTIES",
+  "description": "Find Your Dream Property. Experience Luxury Living. Interactive 3D real estate platform showcasing premier residential and commercial estates across the United States.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
